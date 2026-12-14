@@ -32,6 +32,7 @@ Me chamo Antoniel da Silva Alves, mas pode me chamar de Niel. Sou somente um apa
   <img alt="Python" title="Python" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg">&nbsp;&nbsp;
   <img alt="Java" title="Java" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg">&nbsp;&nbsp;
   <img alt="C" title="C" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg">&nbsp;&nbsp;
+  <img alt="C++" title="C++" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg">&nbsp;&nbsp;
   <img alt="HTML5" title="HTML5" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg">&nbsp;&nbsp;
   <img alt="CSS3" title="CSS3" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg">&nbsp;&nbsp;
   <img alt="JavaScript" title="JavaScript" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg">&nbsp;&nbsp;
@@ -57,6 +58,6 @@ Também uso: **JavaFX**, **JDBC** e **CustomTkinter**.
 ### 📊 Estatísticas
 
 <p align="left">
-  <img alt="Estatísticas do GitHub" height="200" src="https://github-readme-stats.vercel.app/api?username=niels2dev&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br">
+  <img alt="Estatísticas do GitHub" height="200" src="https://github-readme-stats.vercel.app/api?username=niels2dev&show_icons=true&theme=tokyonight&locale=pt-br">
   <img alt="Linguagens mais usadas" height="200" src="https://github-readme-stats.vercel.app/api/top-langs/?username=niels2dev&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=8">
 </p>
