@@ -2,7 +2,7 @@
 
 **`Estudante de Ciência da Computação`**
 
-Me chamo Antoniel da Silva Alves, mas pode me chamar de Niel. Sou somente um apaixonado por tecnologia e estudo Ciência da Computação na UERN (Universidade do Estado do Rio Grande do Norte), no Campus de Natal. Ainda estou aprendendo, e uso este GitHub para guardar meus estudos e projetos e acompanhar minha evolução. Também tenho um canal no YouTube, o [NielS2](https://www.youtube.com/@NielS2l), e um perfil no Instagram, o [niel_developer](https://www.instagram.com/niel_developer/).
+Me chamo Antoniel da Silva Alves, mas pode me chamar de Niel. Sou somente um apaixonado por tecnologia e estudo Ciência da Computação na UERN (Universidade do Estado do Rio Grande do Norte), no Campus de Natal. Ainda estou aprendendo, e uso este GitHub para guardar meus estudos e projetos e acompanhar minha evolução. Também tenho um canal no YouTube, o [NielS2](https://www.youtube.com/@NielS2l), e um perfil no Instagram, o [niel_developer](https://www.instagram.com/niels2dev/).
 
 <p align="left">
   <a href="https://www.youtube.com/@NielS2l?sub_confirmation=1"><img alt="Inscritos no YouTube" title="Inscritos no YouTube" src="https://custom-icon-badges.demolab.com/youtube/channel/subscribers/UC8ervfiBZg7SOiVPP4aBkSA?color=%237C3AED&label=Inscreva-se&logo=video&logoColor=white&style=for-the-badge&labelColor=5B21B6"></a>
@@ -19,7 +19,7 @@ Me chamo Antoniel da Silva Alves, mas pode me chamar de Niel. Sou somente um apa
 
 <p align="left">
   <a href="https://www.youtube.com/@NielS2l"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
-  <a href="https://www.instagram.com/niel_developer/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+  <a href="https://www.instagram.com/niels2dev/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
   <a href="https://www.linkedin.com/in/antonieldasilva2026/"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin-white&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:antonielsilva2026@outlook.com.br"><img src="https://img.shields.io/badge/E--mail-0078D4?style=for-the-badge&logo=maildotru&logoColor=white" alt="E-mail"></a>
 </p>
